@@ -6,4 +6,4 @@ The widget dock for Windows 10 and 11: your apps, live widgets and a launcher in
 
 This repository only hosts the installers and the update feed that Pinbar checks for new versions. Every release is listed under [Releases](https://github.com/pinkeshpatel1998/pinbar-releases/releases).
 
-Try it free for 14 days. Support: support@codetej.com
+Try it free for 7 days. Support: support@codetej.com
